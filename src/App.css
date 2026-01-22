@@ -1,0 +1,202 @@
+:root {
+  --bg: #f6f8ff;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: rgba(17, 24, 39, 0.65);
+  --border: rgba(17, 24, 39, 0.12);
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, #f6f8ff, #fff6fb);
+}
+
+.page {
+  min-height: 100vh;
+  padding: 28px 14px;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 860px;
+}
+
+.header {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  font-size: 36px;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+  margin-top: 16px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 18px;
+}
+
+.formHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.field {
+  margin-bottom: 12px;
+}
+
+.label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.input, .textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  outline: none;
+  background: #fff;
+}
+
+.inputError {
+  border-color: rgba(220, 38, 38, 0.55);
+}
+
+.error {
+  margin-top: 6px;
+  color: rgb(220, 38, 38);
+  font-size: 13px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btnPrimary {
+  width: 100%;
+}
+
+.btnGhost {
+  background: rgba(0,0,0,0.06);
+}
+
+.btnSmall {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.06);
+}
+
+.btnDanger {
+  background: rgba(220, 38, 38, 0.12);
+  color: rgb(153, 27, 27);
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.chip {
+  border: 1px solid var(--border);
+  background: rgba(0,0,0,0.03);
+  padding: 8px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.chipActive {
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(99, 102, 241, 0.35);
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.itemLeft {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.itemText { max-width: 540px; }
+
+.itemTitle {
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.itemDesc {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.itemActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.itemDone {
+  background: rgba(16, 185, 129, 0.06);
+}
+
+.itemDone .itemTitle {
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+.itemDone .itemDesc {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.empty {
+  color: var(--muted);
+  margin: 0;
+}
